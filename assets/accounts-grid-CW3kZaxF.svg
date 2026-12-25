@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="912" viewBox="0 0 1200 912" role="img" aria-label="Grid of verified account cards — exchanges, banks, gateways, wallets and more">
+<rect width="1200" height="912" fill="#FFF7F8"/>
+
+<g>
+<rect x="90" y="110" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="148" cy="176" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 136 176 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="172" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">MEXC</text>
+<text x="194" y="206" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="124" y="238" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="124" y="259" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="450" y="110" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="508" cy="176" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 496 176 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="554" y="172" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">BANK</text>
+<text x="554" y="206" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="484" y="238" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="484" y="259" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="810" y="110" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="868" cy="176" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 856 176 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="914" y="172" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">GATEWAY</text>
+<text x="914" y="206" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="844" y="238" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="844" y="259" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="90" y="360" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="148" cy="426" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 136 426 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="422" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">WALLET</text>
+<text x="194" y="456" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="124" y="488" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="124" y="509" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="450" y="360" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="508" cy="426" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 496 426 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="554" y="422" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">ADS</text>
+<text x="554" y="456" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="484" y="488" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="484" y="509" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="810" y="360" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="868" cy="426" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 856 426 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="914" y="422" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">LLC</text>
+<text x="914" y="456" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="844" y="488" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="844" y="509" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="90" y="610" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="148" cy="676" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 136 676 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="194" y="672" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">EXCHANGE</text>
+<text x="194" y="706" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="124" y="738" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="124" y="759" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="450" y="610" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="508" cy="676" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 496 676 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="554" y="672" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">FINTECH</text>
+<text x="554" y="706" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="484" y="738" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="484" y="759" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+<g>
+<rect x="810" y="610" width="310" height="190" rx="20" fill="#FFFFFF" stroke="#F6C9D2" stroke-width="3"/>
+<circle cx="868" cy="676" r="30" fill="#FFF7F8" stroke="#C8102E" stroke-width="5"/>
+<path d="M 856 676 l 10 11 l 17 -19" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="914" y="672" font-family="Archivo, Arial, sans-serif" font-size="27" font-weight="800" fill="#2A0E16">AGED</text>
+<text x="914" y="706" font-family="Work Sans, Arial, sans-serif" font-size="20" fill="#8F0A20">KYC cleared</text>
+<rect x="844" y="738" width="170" height="11" rx="5.5" fill="#F6C9D2"/>
+<rect x="844" y="759" width="118" height="11" rx="5.5" fill="#F6C9D2" opacity="0.6"/>
+</g>
+</svg>

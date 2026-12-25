@@ -1,0 +1,1 @@
+var e=`/assets/hero-hub-Dvyrp02r.svg`;export{e as t};

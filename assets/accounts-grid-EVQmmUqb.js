@@ -1,0 +1,1 @@
+var e=`/assets/accounts-grid-CW3kZaxF.svg`;export{e as t};
